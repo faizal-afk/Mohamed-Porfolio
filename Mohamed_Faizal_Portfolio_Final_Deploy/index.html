@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Faizal | AI/ML Engineer</title>
+<meta name="description" content="Portfolio of Mohamed Faizal - AI/ML Engineer, Generative AI, NLP, Python">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06041a;--text:#eef0ff;--mut:#a3a8d0;--v:139,92,246;--c:34,211,238;--m:236,72,153;--line:rgba(139,92,246,.4)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;
+ background-image:radial-gradient(circle at 15% 10%,rgba(91,33,182,.4),transparent 40%),radial-gradient(circle at 85% 30%,rgba(14,116,144,.35),transparent 40%),radial-gradient(circle at 50% 100%,rgba(67,56,202,.35),transparent 45%)}
+a{color:inherit;text-decoration:none}
+section,header,footer{max-width:1240px;margin:0 auto;padding:0 22px}
+/* nav */
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 26px;
+ background:rgba(8,6,34,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 6px 30px rgba(110,70,240,.2)}
+.logo{font-weight:800;letter-spacing:.5px;display:flex;gap:10px;align-items:center}.logo i{font-style:normal;color:rgb(var(--c));text-shadow:0 0 12px rgb(var(--c))}.logo em{font-style:normal;color:rgb(var(--v))}
+.links{display:flex;gap:4px}.links a{padding:8px 16px;border-radius:20px;font-size:14px;color:var(--mut);transition:.25s}
+.links a:hover,.links a.on{color:#fff;background:linear-gradient(135deg,#7c3aed,#4f46e5);box-shadow:0 0 20px rgba(124,58,237,.8)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;font:600 14px Inter;color:#fff;cursor:pointer;position:relative;overflow:hidden;transition:.25s;border:1px solid rgba(196,181,253,.6);
+ background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4f46e5);box-shadow:0 0 24px rgba(139,92,246,.75),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn::before,.card::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-20deg);animation:shine 4s ease-in-out infinite}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 42px rgba(167,139,250,1)}
+.btn.o{background:rgba(20,14,70,.6);border-color:rgba(255,255,255,.7);box-shadow:none}.btn.o:hover{box-shadow:0 0 24px rgba(255,255,255,.4)}
+@keyframes shine{0%,55%{left:-70%}100%{left:140%}}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding-top:34px;padding-bottom:20px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:11px;font-weight:600;letter-spacing:1px;padding:7px 14px;border-radius:20px;border:1px solid rgba(var(--c),.5);background:rgba(var(--c),.08);color:#9ff3ff;margin-bottom:18px}
+.tag b{width:8px;height:8px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 10px #2dd4bf;animation:pl 1.6s infinite}
+@keyframes pl{50%{opacity:.3}}
+h1{font-size:clamp(30px,4.4vw,54px);line-height:1.12;font-weight:800;text-shadow:0 0 30px rgba(255,255,255,.15)}
+.g{background:linear-gradient(90deg,#22d3ee,#8b5cf6 55%,#ec4899);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sl 6s linear infinite;filter:drop-shadow(0 0 14px rgba(139,92,246,.7))}
+@keyframes sl{to{background-position:-200% 0}}
+.role{margin:16px 0 8px;font-size:18px;font-weight:600}.sub{color:var(--mut);line-height:1.6;max-width:520px;font-size:15px}
+.cta{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
+.brain{position:relative;aspect-ratio:1.1;min-height:320px}
+.brain canvas{position:absolute;inset:0;width:100%;height:100%}
+.core{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:14px;display:grid;place-items:center;font:800 28px Inter;color:#fff;
+ background:rgba(10,8,50,.85);border:2px solid #67e8f9;box-shadow:0 0 30px #22d3ee,inset 0 0 18px rgba(34,211,238,.5);text-shadow:0 0 12px #22d3ee;animation:cp 3s ease-in-out infinite}
+@keyframes cp{50%{box-shadow:0 0 55px #22d3ee,inset 0 0 26px rgba(34,211,238,.8)}}
+.chip{position:absolute;padding:9px 16px;border-radius:24px;font-size:12.5px;font-weight:500;background:rgba(14,10,60,.8);border:1px solid rgba(var(--v),.7);box-shadow:0 0 18px rgba(var(--v),.55);animation:fl 6s ease-in-out infinite;white-space:nowrap;backdrop-filter:blur(6px)}
+.chip:nth-of-type(even){animation-delay:-3s;border-color:rgba(var(--c),.7);box-shadow:0 0 18px rgba(var(--c),.5)}
+@keyframes fl{50%{transform:translateY(-9px)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:18px 10px;margin:8px 22px 0;border-radius:16px;border:1px solid var(--line);background:rgba(15,10,60,.6);box-shadow:0 0 30px rgba(var(--v),.25)}
+.stats div{display:flex;gap:14px;align-items:center;padding:4px 22px;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats span{font-size:30px;filter:drop-shadow(0 0 8px rgb(var(--c)))}.stats b{display:block;font-size:17px}.stats small{color:var(--mut);font-size:12px}
+/* headings */
+h2{display:flex;align-items:center;gap:14px;font-size:24px;margin:44px 0 18px}h2::before{content:"</>";color:rgb(var(--c));font-size:20px;text-shadow:0 0 12px rgb(var(--c))}
+h2::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,rgba(var(--v),.9),transparent);box-shadow:0 0 10px rgba(var(--v),.8)}
+/* cards */
+.card{--k:var(--v);position:relative;overflow:hidden;border-radius:16px;padding:16px;background:linear-gradient(160deg,rgba(24,16,80,.7),rgba(10,8,40,.85));border:1px solid rgba(var(--k),.55);
+ box-shadow:0 0 22px rgba(var(--k),.3),inset 0 0 26px rgba(var(--k),.08);transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 0 42px rgba(var(--k),.7),inset 0 0 30px rgba(var(--k),.14)}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.art{height:104px;border-radius:12px;margin-bottom:12px;display:grid;place-items:center;font-size:46px;background:radial-gradient(circle at 50% 40%,rgba(var(--k),.55),rgba(10,8,40,.2));border:1px solid rgba(var(--k),.4);filter:saturate(1.2)}
+.card h3{font-size:15px;margin-bottom:6px}.card p{font-size:12.5px;line-height:1.5;color:var(--mut);min-height:56px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.tags span{font-size:10.5px;padding:3px 9px;border-radius:6px;background:rgba(var(--k),.18);border:1px solid rgba(var(--k),.45)}
+.lk{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:rgb(var(--c))}.lk a:hover{text-shadow:0 0 10px currentColor}
+.new{position:absolute;top:10px;right:-28px;transform:rotate(40deg);background:linear-gradient(90deg,#ec4899,#8b5cf6);font-size:10px;font-weight:700;padding:3px 32px;box-shadow:0 0 14px #ec4899;z-index:2}
+.k1{--k:139,92,246}.k2{--k:34,211,238}.k3{--k:45,212,191}.k4{--k:236,72,153}.k5{--k:255,59,92}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skills h3{margin-bottom:12px;color:rgb(var(--c));text-shadow:0 0 10px rgba(var(--c),.7)}
+.sk{display:flex;flex-wrap:wrap;gap:8px}.sk span{font-size:12px;padding:7px 12px;border-radius:9px;background:rgba(var(--k),.14);border:1px solid rgba(var(--k),.5);box-shadow:0 0 10px rgba(var(--k),.25);transition:.2s}.sk span:hover{transform:translateY(-2px);box-shadow:0 0 18px rgba(var(--k),.8)}
+.trio{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}.trio h3{margin-bottom:12px;font-size:16px}
+.trio ul{list-style:none;padding:0;display:grid;gap:8px;font-size:12.5px;color:var(--mut);line-height:1.45}.trio li::before{content:"◆ ";color:rgb(var(--k));text-shadow:0 0 8px rgb(var(--k))}
+.trio strong{color:var(--text)}.cg{display:inline-block;margin-top:10px;padding:5px 14px;border-radius:8px;font-weight:700;font-size:13px;background:linear-gradient(90deg,#7c3aed,#4f46e5);box-shadow:0 0 16px rgba(124,58,237,.8)}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:44px 0 30px;padding:24px 28px;border-radius:18px;border:1px solid rgba(var(--c),.6);
+ background:linear-gradient(100deg,rgba(14,60,120,.5),rgba(80,30,160,.5));box-shadow:0 0 36px rgba(var(--c),.35)}
+.contact h3{font-size:22px}.contact h3 em{font-style:normal;color:rgb(var(--c));text-shadow:0 0 14px rgb(var(--c))}.contact p{color:var(--mut);font-size:14px;max-width:460px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding-bottom:30px}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.links{display:none}.skills,.trio{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr;row-gap:14px}}
+@media(max-width:600px){.skills,.trio,.stats{grid-template-columns:1fr}.chip{font-size:10.5px;padding:6px 10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<nav>
+ <a class="logo" href="#home"><i>&lt;/&gt;</i>MOHAMED FAIZAL <em>// AI</em></a>
+ <div class="links" id="links"><a href="#home" class="on">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+ <a class="btn" href="assets/resume.pdf" download>⬇ Resume</a>
+</nav>
+
+<section class="hero" id="home">
+ <div>
+  <span class="tag"><b></b>OPEN TO AI/ML OPPORTUNITIES</span>
+  <h1>Hi, I'm <span class="g">Mohamed Faizal</span><br>Building intelligent systems that solve <span class="g">real problems.</span></h1>
+  <p class="role">AI/ML Engineer • Generative AI • NLP • Python</p>
+  <p class="sub" id="about">Final-year B.E. CSE (AI &amp; ML) student at Saranathan College of Engineering, building practical AI applications that turn ideas into real-world solutions.</p>
+  <div class="cta"><a class="btn" href="#projects">➤ Explore Projects →</a><a class="btn o" href="https://github.com/faizal-afk" target="_blank" rel="noopener">⌥ GitHub</a></div>
+ </div>
+ <div class="brain">
+  <canvas id="brain"></canvas><div class="core">AI</div>
+  <span class="chip" style="left:14%;top:2%">✦ Generative AI</span><span class="chip" style="left:0;top:26%">💬 NLP</span><span class="chip" style="left:8%;top:46%">◈ RAG</span>
+  <span class="chip" style="right:2%;top:10%">📈 Machine Learning</span><span class="chip" style="right:0;top:42%">🎧 Recommendation Systems</span><span class="chip" style="right:6%;top:64%">🛢 Data Analytics</span>
+ </div>
+</section>
+
+<div class="stats rv">
+ <div><span>◫</span><p><b>6+</b><small>Projects</small></p></div><div><span>⚙</span><p><b>RAG + NLP</b><small>Retrieval &amp; Generative AI</small></p></div>
+ <div><span>🐍</span><p><b>Python &amp; Flask</b><small>Development Stack</small></p></div><div><span>◎</span><p><b>AI/ML Focus</b><small>Problem Solving with AI</small></p></div>
+</div>
+
+<section id="projects"><h2>Featured Work</h2>
+ <div class="proj">
+  <div class="card k5 rv"><span class="new">NEW</span><div class="art">🏭</div><h3>Industrial Defect Detection AI</h3><p>Autoencoder-based visual inspection: finds defects, draws a box and shows an anomaly heatmap on MVTec AD.</p>
+   <div class="tags"><span>Python</span><span>PyTorch</span><span>Autoencoder</span><span>Flask</span><span>MVTec AD</span></div>
+   <div class="lk"><a href="https://industrialdefectivesystem.onrender.com/" target="_blank" rel="noopener">🔗 Live Demo ↗</a><a href="https://github.com/faizal-afk/INDUSTRIALdefectivesystem" target="_blank" rel="noopener">⌥ GitHub ↗</a></div></div>
+  <div class="card k1 rv"><div class="art">📄</div><h3>RAG Chatbot for PDF Documents</h3><p>Hybrid retrieval chatbot using Gemini embeddings + BM25 with accurate, page-level citations.</p>
+   <div class="tags"><span>Python</span><span>RAG</span><span>Gemini API</span><span>BM25</span><span>ChromaDB</span></div>
+   <div class="lk"><a href="#" target="_blank" rel="noopener">🔗 Live Demo ↗</a><a href="#" target="_blank" rel="noopener">⌥ GitHub ↗</a></div></div>
+  <div class="card k2 rv"><div class="art">🧾</div><h3>ResumeIQ Pro</h3><p>AI-powered resume-role matching using TF-IDF + Cosine Similarity with skill-gap insights.</p>
+   <div class="tags"><span>Python</span><span>Flask</span><span>NLP</span><span>TF-IDF</span><span>scikit-learn</span></div>
+   <div class="lk"><a href="#" target="_blank" rel="noopener">🔗 Live Demo ↗</a><a href="#" target="_blank" rel="noopener">⌥ GitHub ↗</a></div></div>
+  <div class="card k3 rv"><div class="art">📊</div><h3>GlobalTrade AI Pro</h3><p>Fraud risk scoring for foreign trading using Autoencoder + DNN with an interactive marketplace dashboard.</p>
+   <div class="tags"><span>Python</span><span>DNN</span><span>Autoencoder</span><span>Flask</span><span>Power BI</span></div>
+   <div class="lk"><a href="#" target="_blank" rel="noopener">🔗 Live Demo ↗</a><a href="#" target="_blank" rel="noopener">⌥ GitHub ↗</a></div></div>
+  <div class="card k4 rv"><div class="art">🎧</div><h3>Music Recommendation System</h3><p>Mood-based music recommendations using TF-IDF + Cosine Similarity with Tamil/Tanglish mood keywords.</p>
+   <div class="tags"><span>Python</span><span>Flask</span><span>TF-IDF</span><span>NLP</span><span>Cosine Similarity</span></div>
+   <div class="lk"><a href="#" target="_blank" rel="noopener">🔗 Live Demo ↗</a><a href="#" target="_blank" rel="noopener">⌥ GitHub ↗</a></div></div>
+ </div>
+</section>
+
+<section id="skills"><h2>Technical Skills</h2>
+ <div class="skills">
+  <div class="card k1 rv"><h3>&lt;/&gt; Programming</h3><div class="sk"><span>Python</span><span>SQL</span><span>Java Basics</span><span>HTML</span><span>CSS</span><span>Git/GitHub</span></div></div>
+  <div class="card k2 rv"><h3>✦ Generative AI</h3><div class="sk"><span>RAG</span><span>Gemini API</span><span>LangChain</span><span>Ollama</span><span>Embeddings</span><span>BM25</span></div></div>
+  <div class="card k3 rv"><h3>◎ AI / ML</h3><div class="sk"><span>NLP</span><span>TF-IDF</span><span>Cosine Similarity</span><span>scikit-learn</span><span>PyTorch</span><span>Recommendation Systems</span></div></div>
+  <div class="card k4 rv"><h3>▤ Web &amp; Data</h3><div class="sk"><span>Flask</span><span>REST APIs</span><span>SQLite</span><span>ChromaDB</span><span>pandas</span><span>NumPy</span><span>Power BI</span><span>Render</span></div></div>
+ </div>
+</section>
+
+<section id="experience"><div class="trio">
+ <div class="card k1 rv"><h3>💼 Experience</h3><ul><li><strong>Data Analytics Intern — VDart</strong></li><li>Worked on data analysis and business insights using Python.</li><li>Wrote and optimized SQL queries for data extraction and analysis.</li><li>Performed data cleaning and reporting in Excel.</li><li>Built interactive dashboards and visualizations in Power BI.</li></ul></div>
+ <div class="card k2 rv" id="education"><h3>🎓 Education</h3><ul><li><strong>B.E. CSE (AI &amp; ML)</strong></li><li>Saranathan College of Engineering</li><li>2023 – 2027</li></ul><span class="cg">CGPA: 7.695</span></div>
+ <div class="card k4 rv"><h3>🏅 Certifications</h3><ul><li>Applied Machine Learning and AI — CII with HP Centre for AI</li><li>GenAI Powered Data Analytics Job Simulation — Tata Forage</li><li>Python Programming Certification</li><li>SQL (Database Management) Certification</li><li>Java Programming Certification</li></ul></div>
+</div></section>
+
+<section id="contact"><div class="contact rv">
+ <h3>➤ Have an AI problem to solve? <em>Let's build it.</em></h3>
+ <p>Open to internships, full-time opportunities, and collaborations in AI/ML, Generative AI, and Data Analytics.</p>
+ <a class="btn" href="mailto:your-email@example.com">✉ Get in touch →</a>
+</div></section>
+<footer>© 2026 Mohamed Faizal · Built with passion for AI</footer>
+
+<script>
+/* ---- glowing neural brain ---- */
+const c=document.getElementById('brain'),x=c.getContext('2d'),D=Math.min(devicePixelRatio||1,2);let W,H;
+function size(){const r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
+size();addEventListener('resize',size);
+const inside=(a,b)=>a*a+((b+.05)/.75)**2<1||((a-.45)/.38)**2+((b-.62)/.22)**2<1||((a-.1)/.12)**2+((b-.75)/.3)**2<1;
+const P=[];while(P.length<200){const a=Math.random()*2.2-1.1,b=Math.random()*2-1;if(inside(a,b))P.push({x:a,y:b,z:(Math.random()-.5)*1.1*(1-.5*Math.abs(a))})}
+const E=[];for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y,P[i].z-P[j].z);if(d<.25)E.push([i,j])}
+const U=Array.from({length:18},()=>({e:Math.random()*E.length|0,t:Math.random(),s:.006+Math.random()*.01}));
+function draw(t){
+ x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+ const g=x.createRadialGradient(W/2,H/2,10,W/2,H/2,W*.5);g.addColorStop(0,'rgba(80,60,255,.35)');g.addColorStop(.6,'rgba(120,40,200,.12)');g.addColorStop(1,'transparent');x.fillStyle=g;x.fillRect(0,0,W,H);
+ const a=Math.sin(t*.0005)*.55,ca=Math.cos(a),sa=Math.sin(a),s=Math.min(W,H*1.15)*.42,Q=P.map(p=>{const X=p.x*ca+p.z*sa,Z=-p.x*sa+p.z*ca,f=1/(1-Z*.3);return{x:W/2+X*s*f,y:H*.48+p.y*s*f,f,h:300-(p.x+1)/2*110}});
+ x.lineWidth=.7;for(const[i,j]of E){const A=Q[i],B=Q[j];x.strokeStyle=`hsla(${(A.h+B.h)/2},95%,65%,.4)`;x.beginPath();x.moveTo(A.x,A.y);x.lineTo(B.x,B.y);x.stroke()}
+ for(const q of Q){x.fillStyle=`hsl(${q.h},100%,72%)`;x.shadowColor=`hsl(${q.h},100%,60%)`;x.shadowBlur=14;x.beginPath();x.arc(q.x,q.y,1.4*q.f+.8,0,7);x.fill()}
+ for(const u of U){u.t+=u.s;if(u.t>1){u.t=0;u.e=Math.random()*E.length|0}const A=Q[E[u.e][0]],B=Q[E[u.e][1]];x.fillStyle='#fff';x.shadowColor='#7df9ff';x.shadowBlur=22;x.beginPath();x.arc(A.x+(B.x-A.x)*u.t,A.y+(B.y-A.y)*u.t,2.6,0,7);x.fill()}
+ x.shadowBlur=0;x.globalCompositeOperation='source-over';requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+/* ---- reveal on scroll + nav highlight ---- */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&(e.target.classList.add('in'),io.unobserve(e.target))),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%5)*80+'ms';io.observe(el)});
+const L=[...document.querySelectorAll('#links a')],S=L.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let k=0;S.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<140)k=i});L.forEach((a,i)=>a.classList.toggle('on',i===k))},{passive:true});
+</script>
+</body></html>
